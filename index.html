@@ -1,0 +1,33 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<link rel="stylesheet" href="Mastermind.css">
+<p>رنگ های داخل این دایره هارو حدس بزنید</p>
+<div class="game-container">
+    <!-- بخش نمایش نتیجه و رنگ‌های مخفی -->
+
+    <div class="all">
+        <div id="secret-row" class="row">
+            <div class="slot hidden" id="s0">?</div>
+            <div class="slot hidden" id="s1">?</div>
+            <div class="slot hidden" id="s2">?</div>
+            <div class="slot hidden" id="s3">?</div>
+        </div>
+
+        <!-- بخش حدس کاربر -->
+        <div id="guess-row" class="row">
+            <div class="slot guess" onclick="changeColor(0)" id="g0" style="background: gray;"></div>
+            <div class="slot guess" onclick="changeColor(1)" id="g1" style="background: gray;"></div>
+            <div class="slot guess" onclick="changeColor(2)" id="g2" style="background: gray;"></div>
+            <div class="slot guess" onclick="changeColor(3)" id="g3" style="background: gray;"></div>
+        </div>
+    </div>
+
+</div>
+<div class="btns">
+    <button onclick="checkGuess()"> حدس رو برسی کن</button>
+    <button id="ag">دوباره</button>
+
+
+</div>
+
+<script src="Mastermind.js"></script>
