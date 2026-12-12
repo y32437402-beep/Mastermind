@@ -1,46 +1,43 @@
 # Mastermind — Color Code Puzzle
 
-A browser-based implementation of a Mastermind-style color guessing game. The player tries to match a hidden sequence of four colors.
+A browser-based color-guessing puzzle built with HTML, CSS, and vanilla JavaScript.
 
-## Project motivation
-This project was built to practice JavaScript logic through a small game involving random values, user input, arrays, loops, and conditional comparisons.
+![Mastermind project illustration](docs/screenshots/project-illustration.svg)
 
-## Problem and approach
-The game turns a code-breaking puzzle into an interactive browser experience. A hidden sequence is generated at the start, and the player's selections are checked against it.
+## English
 
-## Features
+**Features**
 - Random four-color secret sequence
 - Interactive color selection
-- Guess checking
-- Visual feedback for matching positions
-- Win notification
-- Victory sound
+- Guess checking and visual feedback
+- Win notification and victory sound
 
-## Game algorithm
-1. The game selects four colors randomly from a predefined color list.
-2. The player changes the color of each guess slot.
-3. When the guess is checked, each selected position is compared with the corresponding secret position.
-4. Matching positions are revealed in the result row.
-5. If every position matches, the game announces the win.
+**Game logic**  
+A four-color sequence is generated at the beginning of a round. The player selects colors for each position and submits a guess. The current implementation checks each position independently; it does not implement every duplicate-color feedback rule used by the full Mastermind game.
 
-The current implementation compares each position independently; it does not implement all duplicate-color feedback rules found in some Mastermind variants.
+**Tech stack:** HTML · CSS · Vanilla JavaScript · DOM API · Browser Audio API
 
-## Development challenges
-- Generating a random secret sequence
-- Cycling through available colors
-- Comparing player selections with the secret sequence
-- Updating the visual result in the page
-- Triggering sound and win feedback
+**Run locally:** Open `index.html` in a modern browser. Keep the JavaScript, CSS, and audio file in their expected relative locations.
 
-## Technology stack
-HTML, CSS, vanilla JavaScript, and the browser Audio API.
+[GitHub repository](https://github.com/y32437402-beep/Mastermind)
 
-## Skills demonstrated
-Arrays, loops, random number generation, conditionals, DOM updates, event listeners, and simple game logic.
+---
 
-## Run locally
-Open index.html in a modern browser. Keep the JavaScript, CSS, and audio asset in their expected relative locations.
+## فارسی
 
-## Links
-- GitHub: https://github.com/y32437402-beep/Mastermind
-- Live demo: not confirmed.
+**Mastermind** یک بازی فکری حدس کد رنگی است که با HTML، CSS و JavaScript خالص در مرورگر اجرا می‌شود.
+
+**امکانات**
+- تولید ترکیب مخفی چهاررنگ
+- انتخاب تعاملی رنگ‌ها
+- بررسی حدس و نمایش بازخورد
+- اعلام برنده‌شدن و پخش صدای پیروزی
+
+**منطق بازی**  
+در شروع هر دور یک ترکیب چهاررنگ ساخته می‌شود. بازیکن برای هر جایگاه رنگی انتخاب می‌کند و حدس خود را بررسی می‌کند. در پیاده‌سازی فعلی هر جایگاه به‌صورت مستقل مقایسه می‌شود و تمام قوانین بازخورد مربوط به رنگ‌های تکراری در نسخهٔ کامل Mastermind پیاده‌سازی نشده‌اند.
+
+**فناوری‌ها:** HTML · CSS · JavaScript · DOM · Web Audio API
+
+**اجرا:** فایل `index.html` را در مرورگر باز کنید و فایل‌های JavaScript، CSS و صوت را در مسیرهای نسبی مورد انتظار نگه دارید.
+
+[مشاهدهٔ مخزن در GitHub](https://github.com/y32437402-beep/Mastermind)
